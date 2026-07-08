@@ -12,4 +12,8 @@ The data for this project was collected through an online experiment administere
 
 ## Findings
 
-The research outputs showed that participants who were exposed to self-focused appeal exhibited higher purchase intention towards sustainable clothing than those exposed to other-focused appeal. However, there were no main effects of outcome framing and its interaction with the reference type found on purchase intention. For marketers in the fashion and sustainability industry, the findings suggest using advertising messages with self-focused appeal could enhance purchase intention.
+The research outputs showed that participants who were exposed to self-focused appeal exhibited higher purchase intention towards sustainable clothing than those exposed to other-focused appeal.
+
+However, there were no main effects of outcome framing and its interaction with the reference type found on purchase intention.
+
+For marketers in the fashion and sustainability industry, the findings suggest using advertising messages with self-focused appeal could enhance purchase intention.
