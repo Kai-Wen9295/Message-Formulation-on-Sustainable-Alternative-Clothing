@@ -1,7 +1,5 @@
 # Message formulation on sustainable alternative clothing
 
-## Overview
-
 For this project, I investigated how message formulation influences Gen Z consumers' purchase intentions toward sustainable clothing. Specifically, I examined the effects of *outcome framing* (gain vs. loss) and *reference type* (self-focused vs. other-focused appeals) using a randomized 2 × 2 online experiment. Participants were exposed to one of four versions of a fictional H&M webshop promoting a sustainable t-shirt, after which their purchase intentions were measured.
 
 To view the final report of this research, go to the 'PersCom Group 6_project report.pdf' file. There you will find the final written report along with any accompanying materials.
